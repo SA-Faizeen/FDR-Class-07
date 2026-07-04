@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+body {
+  background-color: #181a1b;
+}
+.container {
+  width: 1320px;
+  margin: 0 auto;
+}
+
+.headerPart {
+  padding: 20px 0;
+  background-color: #111214;
+  border-bottom: 1px solid #2a2a2e;
+}
+
+.logo {
+  width: 30%;
+}
+
+.logo-text {
+  font-family: "Source Code Pro", monospace;
+  font-size: 25px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 2px;
+  border-bottom: 4px solid crimson;
+  padding-bottom: 4px;
+  margin-left: 100px;
+}
+
+.menu {
+  width: 70%;
+}
+
+.mainFlex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu ul {
+  display: flex;
+  justify-content: end;
+  column-gap: 40px;
+  margin-right: 70px;
+}
+
+.menu ul li a {
+  position: relative;
+  color: white;
+  border: 0;
+  font-family: "Source Code Pro", monospace;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.menu ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  background-color: crimson;
+  transition: width 0.25s;
+}
+
+.menu ul li a:hover::after {
+  width: 100%;
+}
+
+.projects-section {
+  width: 1000px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  padding: 60px 0;
+}
+
+.projects-grid {
+  display: flex;
+  padding: 60px 0;
+}
+
+.project-card {
+  font-family: sans-serif;
+  background-color: #16161a;
+  border: 1px solid #2a2a2e;
+  width: 317px;
+  transition: 0.2s;
+  margin-right: 24px;
+}
+
+.project-card:hover {
+  border-color: #52525b;
+  transform: translateY(-6px);
+}
+
+.project-img {
+  height: 120px;
+  background-color: #1c1c1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #2a2a2e;
+}
+
+.project-img i {
+  font-size: 36px;
+  color: #3f3f46;
+}
+
+.project-info {
+  padding: 24px;
+}
+
+.project-info h3 {
+  font-size: 16px;
+  color: #e4e4e7;
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  font-size: 14px;
+  color: #71717a;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.project-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.project-tags span {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #52525b;
+  border: 1px solid #2a2a2e;
+  padding: 3px 10px;
+}
+
+.project-link {
+  font-size: 13px;
+  color: #71717a;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+
+.project-link:hover {
+  color: #e4e4e7;
+}
